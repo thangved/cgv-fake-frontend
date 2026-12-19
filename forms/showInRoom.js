@@ -1,4 +1,3 @@
-/* eslint-disable @next/next/no-img-element */
 import LoadingOverlay from '@/components/LoadingOverlay';
 import LanguageService from '@/services/language.service';
 import MovieService from '@/services/movie.service';

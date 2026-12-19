@@ -1,4 +1,3 @@
-/* eslint-disable @next/next/no-img-element */
 import { uploadFile } from '@/firebase';
 import { FileUploadOutlined } from '@mui/icons-material';
 import { Button, Checkbox, FormControlLabel, TextField } from '@mui/material';

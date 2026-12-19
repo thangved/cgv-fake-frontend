@@ -1,4 +1,3 @@
-/* eslint-disable @next/next/no-img-element */
 import clsx from 'clsx';
 import { Cabin } from 'next/font/google';
 

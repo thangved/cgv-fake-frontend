@@ -1,4 +1,3 @@
-/* eslint-disable @next/next/no-img-element */
 import LoadingOverlay from '@/components/LoadingOverlay';
 import AcpLayout from '@/layouts/AcpLayout';
 import InvoiceService from '@/services/invoice.service';

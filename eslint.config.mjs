@@ -3,7 +3,10 @@ import next from 'eslint-config-next';
 
 export default defineConfig([
 	...next.map((config) => {
-		if (config.languageOptions?.parser?.meta?.name !== 'eslint-config-next/parser') {
+		if (
+			config.languageOptions?.parser?.meta?.name !==
+			'eslint-config-next/parser'
+		) {
 			return config;
 		}
 

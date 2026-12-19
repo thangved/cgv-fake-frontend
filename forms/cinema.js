@@ -1,4 +1,3 @@
-/* eslint-disable @next/next/no-img-element */
 import LoadingOverlay from '@/components/LoadingOverlay';
 import ProvinceService from '@/services/province.service';
 import {

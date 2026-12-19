@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@aldabil/react-scheduler':
-        specifier: ^2.7.8
-        version: 2.9.5(862d79c80862666ba3611b5a42f2a79d)
+        specifier: ^3.0.0
+        version: 3.1.2(8935c333373e6f8da03fb2ca1b88b77b)
       '@ckeditor/ckeditor5-build-classic':
         specifier: ^36.0.1
         version: 36.0.1
@@ -138,14 +138,15 @@ importers:
 
 packages:
 
-  '@aldabil/react-scheduler@2.9.5':
-    resolution: {integrity: sha512-PM8D0aFtXIj0XQWvllzwsJuqE1vu34pq33OrcInSMqLAYLgWfRrEh6rYaFJeJ1kAQuzvBGXr0GmVxYut97rIcA==}
+  '@aldabil/react-scheduler@3.1.2':
+    resolution: {integrity: sha512-icx6O729BaxQG3gynF7Eaj9TBIXj4kM19vF23HOq88CcTqFtb2z+EGQN+L1afkrAHJaxlj4PQg9KXH2gNyRLWA==}
     peerDependencies:
-      '@mui/icons-material': '>=5.0.0'
-      '@mui/material': '>=5.0.0'
-      '@mui/x-date-pickers': '>=6.19.0'
-      date-fns: '>=3.2.0'
-      react: '>=17.0.0'
+      '@mui/icons-material': '>=7.0.0'
+      '@mui/material': '>=7.0.0'
+      '@mui/x-date-pickers': '>=7.0.0 & <8.0.0'
+      date-fns: '>=4.0.0'
+      react: '>=18.0.0'
+      react-dom: '>=18.0.0'
       rrule: '>=2.8.1'
     peerDependenciesMeta:
       rrule:
@@ -3095,13 +3096,14 @@ packages:
 
 snapshots:
 
-  '@aldabil/react-scheduler@2.9.5(862d79c80862666ba3611b5a42f2a79d)':
+  '@aldabil/react-scheduler@3.1.2(8935c333373e6f8da03fb2ca1b88b77b)':
     dependencies:
       '@mui/icons-material': 5.18.0(@mui/material@5.18.0(@emotion/react@11.14.0(@types/react@19.3.4)(react@18.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.4)(react@18.3.1)(supports-color@7.2.0))(@types/react@19.3.4)(react@18.3.1)(supports-color@7.2.0))(@types/react@19.3.4)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/react@19.3.4)(react@18.3.1)
       '@mui/material': 5.18.0(@emotion/react@11.14.0(@types/react@19.3.4)(react@18.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.4)(react@18.3.1)(supports-color@7.2.0))(@types/react@19.3.4)(react@18.3.1)(supports-color@7.2.0))(@types/react@19.3.4)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@mui/x-date-pickers': 6.20.2(@emotion/react@11.14.0(@types/react@19.3.4)(react@18.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.4)(react@18.3.1)(supports-color@7.2.0))(@types/react@19.3.4)(react@18.3.1)(supports-color@7.2.0))(@mui/material@5.18.0(@emotion/react@11.14.0(@types/react@19.3.4)(react@18.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.4)(react@18.3.1)(supports-color@7.2.0))(@types/react@19.3.4)(react@18.3.1)(supports-color@7.2.0))(@types/react@19.3.4)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@mui/system@5.18.0(@emotion/react@11.14.0(@types/react@19.3.4)(react@18.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.4)(react@18.3.1)(supports-color@7.2.0))(@types/react@19.3.4)(react@18.3.1)(supports-color@7.2.0))(@types/react@19.3.4)(react@18.3.1))(@types/react@19.3.4)(date-fns@2.30.0)(dayjs@1.11.23)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       date-fns: 2.30.0
       react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
 
   '@babel/code-frame@7.29.20':
     dependencies:

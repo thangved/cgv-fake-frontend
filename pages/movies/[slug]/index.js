@@ -46,6 +46,7 @@ export async function getServerSideProps(context) {
 const Movie = ({ movieDetails, showNows, provinces }) => {
 	const [showTrailer, setShowTrailer] = useState(false);
 	const [editing, setEditing] = useState(false);
+	const [editingMovieId, setEditingMovieId] = useState(movieDetails.id);
 	const [filter, setFilter] = useState({
 		provinceId: 0,
 		date: dayjs(new Date()).format('YYYY-MM-DD'),
@@ -75,19 +76,16 @@ const Movie = ({ movieDetails, showNows, provinces }) => {
 	const handleUpdate = async (values) => {
 		try {
 			await MovieService.update(values.id, values);
-		} catch (error) {
+		} catch {
 		} finally {
 			setEditing(false);
 		}
 	};
 
-	useEffect(() => {
-		setFilter((prev) => ({ ...prev, cinemaId: 0 }));
-	}, [filter.provinceId]);
-
-	useEffect(() => {
+	if (editingMovieId !== movieDetails.id) {
+		setEditingMovieId(movieDetails.id);
 		setEditing(false);
-	}, [movieDetails.id]);
+	}
 
 	useEffect(() => {
 		parent.current && autoAnimate(parent.current);
@@ -259,6 +257,7 @@ const Movie = ({ movieDetails, showNows, provinces }) => {
 									setFilter((prev) => ({
 										...prev,
 										provinceId: event.target.value,
+										cinemaId: 0,
 									}))
 								}
 							>

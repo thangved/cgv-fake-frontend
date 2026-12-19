@@ -244,7 +244,7 @@ const MovieForm = ({
 													value: imageURL,
 												},
 											});
-										} catch (error) {}
+										} catch {}
 									}}
 								/>
 							</Button>

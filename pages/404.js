@@ -13,7 +13,7 @@ const tomorrow = Tomorrow({
 	subsets: ['latin'],
 });
 
-const _404 = () => {
+const NotFound = () => {
 	const wrapperRef = useRef();
 	const currentUser = useSelector((state) => state.user.value);
 
@@ -81,6 +81,6 @@ const _404 = () => {
 	);
 };
 
-_404.layout = ({ children }) => children;
+NotFound.layout = ({ children }) => children;
 
-export default _404;
+export default NotFound;

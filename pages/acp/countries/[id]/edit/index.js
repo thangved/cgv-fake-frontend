@@ -18,7 +18,7 @@ const EditCountry = () => {
 		try {
 			await CountryService.update(router.query.id, values);
 			router.back();
-		} catch (error) {}
+		} catch {}
 	};
 
 	if (isLoading) return <LoadingOverlay />;

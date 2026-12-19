@@ -33,7 +33,7 @@ const Authentication = () => {
 				setLoading(true);
 				const res = await AuthService.auth();
 				dispatch(setValue(res));
-			} catch (error) {
+			} catch {
 			} finally {
 				setLoading(false);
 				dispatch(checked());

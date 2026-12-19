@@ -6,7 +6,7 @@
 		"dev": "next dev",
 		"build": "next build",
 		"start": "next start",
-		"lint": "next lint",
+		"lint": "eslint .",
 		"format": "prettier --write .",
 		"prepare": "husky install",
 		"analyze": "cross-env ANALYZE=true next build"
@@ -32,7 +32,7 @@
 		"cross-env": "^7.0.3",
 		"date-fns": "^2.29.3",
 		"dayjs": "^1.11.7",
-		"eslint": "10.8.0",
+		"eslint": "9.39.5",
 		"eslint-config-next": "16.2.12",
 		"firebase": "^10.0.0",
 		"formik": "^2.2.9",

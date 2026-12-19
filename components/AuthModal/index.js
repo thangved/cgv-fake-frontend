@@ -19,7 +19,7 @@ import styles from './AuthModal.module.css';
 const AuthModal = ({ open, onClose }) => {
 	const [registerPayload, setRegisterPayload] = useState(null);
 	const [currentIndex, setCurrentIndex] = useState(0);
-	const [key, setKey] = useState(Math.random());
+	const [key, setKey] = useState(0);
 	const { data: genders } = useQuery(['genders'], GenderService.getAll, {
 		initialData: [],
 	});
@@ -29,7 +29,7 @@ const AuthModal = ({ open, onClose }) => {
 	const handleGoogleFailed = (result) => {
 		setRegisterPayload(result);
 		setCurrentIndex(1);
-		setKey(Math.random());
+		setKey((prev) => prev + 1);
 	};
 
 	const handleGoogleSuccess = () => {

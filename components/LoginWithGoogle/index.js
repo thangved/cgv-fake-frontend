@@ -33,10 +33,10 @@ const LoginWithGoogle = ({ children, onFailed, onSuccess, ...props }) => {
 				const authRes = await AuthService.auth();
 				dispatch(setValue(authRes));
 				onSuccess();
-			} catch (error) {
+			} catch {
 				onFailed(result);
 			}
-		} catch (error) {
+		} catch {
 		} finally {
 			setLoading(false);
 		}

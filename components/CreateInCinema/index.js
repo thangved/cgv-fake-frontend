@@ -52,7 +52,7 @@ const CreateInCinema = ({ movieDetails, cinemaDetails }) => {
 	const handleDelete = async () => {
 		try {
 			await ShowService.delete(deleteId);
-		} catch (error) {
+		} catch {
 		} finally {
 			refetch();
 			setDeleteId(null);

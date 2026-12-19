@@ -34,7 +34,7 @@ const CreateModal = ({ open, payload, onClose, refetch }) => {
 		try {
 			await SeatRowService.create(values);
 			onClose();
-		} catch (error) {
+		} catch {
 		} finally {
 			refetch();
 		}
@@ -62,7 +62,7 @@ const EditModal = ({ open, payload, onClose, refetch }) => {
 		try {
 			await SeatRowService.update(payload.id, values);
 			onClose();
-		} catch (error) {
+		} catch {
 		} finally {
 			refetch();
 		}
@@ -72,7 +72,7 @@ const EditModal = ({ open, payload, onClose, refetch }) => {
 		try {
 			await SeatRowService.delete(payload.id);
 			onClose();
-		} catch (error) {
+		} catch {
 		} finally {
 			setAnchorEl(null);
 			refetch();

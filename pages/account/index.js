@@ -23,7 +23,7 @@ export async function getServerSideProps() {
 				genders,
 			},
 		};
-	} catch (error) {}
+	} catch {}
 }
 
 const Account = ({ genders = [] }) => {
@@ -39,7 +39,7 @@ const Account = ({ genders = [] }) => {
 
 			const authRes = await AuthService.auth();
 			dispatch(setValue(authRes));
-		} catch (error) {
+		} catch {
 		} finally {
 			setLoading(false);
 		}

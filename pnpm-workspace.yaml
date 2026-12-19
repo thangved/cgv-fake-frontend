@@ -1,0 +1,4 @@
+allowBuilds:
+    '@ckeditor/ckeditor5-react': true
+    protobufjs: true
+    sharp: true

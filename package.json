@@ -34,7 +34,7 @@
 		"dayjs": "^1.11.7",
 		"eslint": "9.39.5",
 		"eslint-config-next": "16.5.3",
-		"firebase": "^10.0.0",
+		"firebase": "^13.0.0",
 		"formik": "^2.2.9",
 		"http-proxy": "^1.18.1",
 		"next": "16.5.3",

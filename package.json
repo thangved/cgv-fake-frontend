@@ -13,7 +13,7 @@
 	},
 	"dependencies": {
 		"@aldabil/react-scheduler": "^3.0.0",
-		"@ckeditor/ckeditor5-build-classic": "^36.0.1",
+		"@ckeditor/ckeditor5-build-classic": "^44.0.0",
 		"@ckeditor/ckeditor5-react": "^5.1.0",
 		"@emotion/react": "^11.10.6",
 		"@emotion/styled": "^11.10.6",

@@ -93,8 +93,8 @@ importers:
         specifier: 18.3.1
         version: 18.3.1
       react-aspect-ratio:
-        specifier: ^1.1.4
-        version: 1.1.9(react@18.3.1)
+        specifier: ^2.0.0
+        version: 2.0.1(react@18.3.1)
       react-dom:
         specifier: 18.3.1
         version: 18.3.1(react@18.3.1)
@@ -2895,10 +2895,11 @@ packages:
     resolution: {integrity: sha512-AUEYOZh80ndDTsO4lge/I158J/3DPdBMyl1Al7v01bRbLfbrmTAYY+QzJaNNhNosEyyl0JsPw6aXL/TOCrru0Q==}
     engines: {node: '>=20.0.0'}
 
-  react-aspect-ratio@1.1.9:
-    resolution: {integrity: sha512-VSVpSEXpVtGhACZOjx3wSYqHfscKuDYcla+xQBz+RVjgn440vFWsZWJ0nqzRfudXJPkwnn1V43CwtAYD3cNxHQ==}
+  react-aspect-ratio@2.0.1:
+    resolution: {integrity: sha512-ZFqkknW3rdt6JvanuhJoUJQNB5nTbZHYwzVH7JiDOn9AusSwqNo9k/jkHcISSYwkTvJqZIYkdL2oD7eb9btXkw==}
+    engines: {node: '>=20'}
     peerDependencies:
-      react: ^0.14.7 || ^15.0.0 || ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+      react: '>=19.0.0'
 
   react-dom@18.3.1:
     resolution: {integrity: sha512-5m4nQKp+rZRb09LNH59GM4BxTh9251/ylbKIbpe7TpGxfJ+9kv6BLkLBXIjjspbgbnIBNqlI23tRnTWT0snUIw==}
@@ -6800,7 +6801,7 @@ snapshots:
 
   re2js@2.11.0: {}
 
-  react-aspect-ratio@1.1.9(react@18.3.1):
+  react-aspect-ratio@2.0.1(react@18.3.1):
     dependencies:
       react: 18.3.1
 

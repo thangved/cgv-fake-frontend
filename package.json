@@ -30,7 +30,7 @@
 		"axios": "^1.18.0",
 		"clsx": "^1.2.1",
 		"cross-env": "^7.0.3",
-		"date-fns": "^2.29.3",
+		"date-fns": "^4.0.0",
 		"dayjs": "^1.11.7",
 		"eslint": "9.39.5",
 		"eslint-config-next": "16.5.3",

@@ -104,7 +104,7 @@ const Languages = () => {
 										label="Edit"
 										onClick={() => {
 											router.push(
-												`/acp/languages/${row.id}/edit`
+												`/acp/languages/${row.id}/edit`,
 											);
 										}}
 									/>,

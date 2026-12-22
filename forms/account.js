@@ -35,7 +35,7 @@ const AccountForm = ({
 }) => {
 	const { data: genders, isLoading } = useQuery(
 		['genders'],
-		GenderService.getAll
+		GenderService.getAll,
 	);
 
 	if (isLoading) return <LoadingOverlay />;
@@ -55,7 +55,7 @@ const AccountForm = ({
 
 	if (!hidePassword) {
 		validationSchema.password = Yup.string().required(
-			'Vui lòng nhập mật khẩu'
+			'Vui lòng nhập mật khẩu',
 		);
 	}
 

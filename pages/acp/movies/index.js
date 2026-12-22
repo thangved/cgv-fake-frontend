@@ -156,7 +156,7 @@ const Movies = () => {
 										label="Edit"
 										onClick={() => {
 											router.push(
-												`/acp/movies/${row.id}/edit`
+												`/acp/movies/${row.id}/edit`,
 											);
 										}}
 									/>,

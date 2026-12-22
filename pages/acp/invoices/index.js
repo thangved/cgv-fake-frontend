@@ -86,7 +86,7 @@ const Rooms = () => {
 										label="Details"
 										onClick={() => {
 											router.push(
-												`/acp/invoices/${row.id}`
+												`/acp/invoices/${row.id}`,
 											);
 										}}
 									/>,

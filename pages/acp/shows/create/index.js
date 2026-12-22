@@ -19,12 +19,12 @@ const CreateShow = () => {
 
 	const { data: movieDetails, isLoading } = useQuery(
 		['movie', router.query.movieId],
-		() => MovieService.getByIdOrSlug(router.query.movieId)
+		() => MovieService.getByIdOrSlug(router.query.movieId),
 	);
 
 	const { data: cinemas, isLoading: ld2 } = useQuery(
 		['cinemas'],
-		CinemaService.getAll
+		CinemaService.getAll,
 	);
 
 	useEffect(() => {
@@ -61,7 +61,7 @@ const CreateShow = () => {
 							<h5 style={{ margin: '10px 0' }}>
 								Khởi chiếu:{' '}
 								{dayjs(movieDetails.showAt).format(
-									'DD/MM/YYYY'
+									'DD/MM/YYYY',
 								)}
 							</h5>
 						</div>

@@ -30,18 +30,18 @@ const ShowInRoomForm = ({
 }) => {
 	const { data: movies, isLoading } = useQuery(
 		['movies'],
-		MovieService.getAll
+		MovieService.getAll,
 	);
 
 	const [movieId, setMovieId] = useState(0);
 
 	const { data: movieDetails } = useQuery(['movie', movieId], () =>
-		MovieService.getByIdOrSlug(movieId)
+		MovieService.getByIdOrSlug(movieId),
 	);
 
 	const { data: languages, isLoading: ld3 } = useQuery(
 		['languages'],
-		LanguageService.getAll
+		LanguageService.getAll,
 	);
 
 	if (isLoading || ld3) return <LoadingOverlay />;
@@ -103,9 +103,9 @@ const ShowInRoomForm = ({
 									addMinutes(
 										values.startAt,
 										movies.find(
-											(e) => e.id === +event.target.value
-										).minutes
-									)
+											(e) => e.id === +event.target.value,
+										).minutes,
+									),
 								);
 								handleChange(event);
 							}}
@@ -169,7 +169,7 @@ const ShowInRoomForm = ({
 							if (movieDetails) {
 								setFieldValue(
 									'endAt',
-									addMinutes(value.$d, movieDetails.minutes)
+									addMinutes(value.$d, movieDetails.minutes),
 								);
 							}
 

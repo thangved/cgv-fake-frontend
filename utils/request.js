@@ -18,7 +18,7 @@ request.interceptors.response.use(
 	},
 	(error) => {
 		throw error.response?.data.message || error.toString();
-	}
+	},
 );
 
 export default request;

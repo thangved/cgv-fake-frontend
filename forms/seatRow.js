@@ -18,7 +18,7 @@ const SeatRowForm = ({
 }) => {
 	const { data: seatTypes, isLoading } = useQuery(
 		['seat-types'],
-		SeatTypeService.getAll
+		SeatTypeService.getAll,
 	);
 
 	if (isLoading) return <LoadingOverlay />;

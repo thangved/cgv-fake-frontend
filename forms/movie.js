@@ -46,12 +46,12 @@ const MovieForm = ({
 }) => {
 	const { data: countries, isLoading: loadingCountries } = useQuery(
 		['countries'],
-		CountryService.getAll
+		CountryService.getAll,
 	);
 
 	const { data: categories, isLoading: loadingCategories } = useQuery(
 		['categories'],
-		CategoryService.getAll
+		CategoryService.getAll,
 	);
 
 	if (loadingCountries || loadingCategories) return <LoadingOverlay />;
@@ -74,10 +74,10 @@ const MovieForm = ({
 				minutes: Yup.number().required('Vui lòng nhập thời lượng phim'),
 				content: Yup.string().required('Vui lòng nhập nội dung phim'),
 				showAt: Yup.date('Ngày chiếu không hợp lệ').required(
-					'Vui lòng chọn ngày chíếu'
+					'Vui lòng chọn ngày chíếu',
 				),
 				showTo: Yup.date('Ngày kết thúc không hợp lệ').required(
-					'Vui lòng chọn ngày kết thúc'
+					'Vui lòng chọn ngày kết thúc',
 				),
 			})}
 			enableReinitialize
@@ -234,9 +234,8 @@ const MovieForm = ({
 											const file = event.target.files[0];
 											if (!file) return;
 
-											const imageURL = await uploadFile(
-												file
-											);
+											const imageURL =
+												await uploadFile(file);
 
 											handleChange({
 												target: {

@@ -9,13 +9,14 @@ const getTicketSlice = createSlice({
 	reducers: {
 		addTicket(state, { payload }) {
 			const existing = !!state.details.find(
-				(e) => e.rowId === payload.rowId && e.seatId === payload.seatId
+				(e) => e.rowId === payload.rowId && e.seatId === payload.seatId,
 			);
 
 			if (existing) {
 				state.details = state.details.filter(
 					(e) =>
-						e.rowId !== payload.rowId || e.seatId !== payload.seatId
+						e.rowId !== payload.rowId ||
+						e.seatId !== payload.seatId,
 				);
 			} else {
 				state.details = [...state.details, payload];
@@ -23,7 +24,7 @@ const getTicketSlice = createSlice({
 
 			state.total = state.details.reduce(
 				(prev, current) => prev + current.price,
-				0
+				0,
 			);
 
 			return state;

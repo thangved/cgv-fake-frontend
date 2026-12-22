@@ -24,13 +24,13 @@ const Shows = () => {
 	const { data: rooms } = useQuery(
 		['rooms', 'cinemaId', cinemaId],
 		() => RoomService.getAll({ cinemaId }),
-		{ initialData: [] }
+		{ initialData: [] },
 	);
 
 	const { data: shows, refetch } = useQuery(
 		['shows', 'cinemaId', cinemaId, 'roomId', roomId],
 		() => ShowService.getAll({ roomId, cinemaId }),
-		{ initialData: [] }
+		{ initialData: [] },
 	);
 
 	const handleCreate = async (values) => {
@@ -91,7 +91,7 @@ const Shows = () => {
 					onEventDrop={async (
 						droppedOn,
 						updatedEvent,
-						originalEvent
+						originalEvent,
 					) => {
 						try {
 							await ShowService.update(updatedEvent.event_id, {

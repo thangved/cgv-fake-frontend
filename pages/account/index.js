@@ -69,7 +69,7 @@ const Account = ({ genders = [] }) => {
 				validationSchema={Yup.object().shape({
 					fullName: Yup.string().required('Vui lòng nhập họ tên'),
 					dateOfBirth: Yup.date(
-						'Ngày sinh phải là một ngày hợp lệ'
+						'Ngày sinh phải là một ngày hợp lệ',
 					).required('Vui lòng chọn ngày sinh'),
 					genderId: Yup.number().required('Vui lòng chọn giới tính'),
 				})}

@@ -38,7 +38,7 @@ const SeatRow = ({ row }) => {
 					className={clsx(styles.seat, {
 						[styles.booked]: seat.booked,
 						[styles.selected]: !!details.find(
-							(e) => e.rowId == row.id && e.seatId === seat.id
+							(e) => e.rowId == row.id && e.seatId === seat.id,
 						),
 					})}
 					style={{
@@ -54,7 +54,7 @@ const SeatRow = ({ row }) => {
 								rowId: row.id,
 								price: row.price,
 								type: row.type,
-							})
+							}),
 						);
 					}}
 				>
@@ -77,13 +77,13 @@ const Ticket = () => {
 	const mainRef = useRef();
 	const { data: showDetails, isLoading } = useQuery(
 		['show', router.query.showId],
-		() => ShowService.getById(router.query.showId)
+		() => ShowService.getById(router.query.showId),
 	);
 
 	const { data: seats } = useQuery(
 		['seats', 'showId', router.query.showId],
 		() => ShowService.getSeats(router.query.showId),
-		{ initialData: [] }
+		{ initialData: [] },
 	);
 
 	const handleCreateInvoice = async () => {

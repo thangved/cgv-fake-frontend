@@ -16,7 +16,7 @@ const SeatRow = ({ quantity, color, label }) => {
 			>
 				{label}
 				{i + 1}
-			</div>
+			</div>,
 		);
 	}
 

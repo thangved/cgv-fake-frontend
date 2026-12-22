@@ -146,7 +146,7 @@ const Banners = () => {
 										label="Edit"
 										onClick={() => {
 											router.push(
-												`/acp/banners/${row.id}/edit`
+												`/acp/banners/${row.id}/edit`,
 											);
 										}}
 									/>,

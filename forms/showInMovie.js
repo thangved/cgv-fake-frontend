@@ -30,17 +30,17 @@ const ShowInMovieForm = ({
 }) => {
 	const { data: rooms, isLoading } = useQuery(
 		['rooms', 'cinemaId', initialValues.cinemaId],
-		() => RoomService.getAll({ cinemaId: initialValues.cinemaId })
+		() => RoomService.getAll({ cinemaId: initialValues.cinemaId }),
 	);
 
 	const { data: movieDetails, isLoading: ld2 } = useQuery(
 		['movie', initialValues.movieId],
-		() => MovieService.getByIdOrSlug(initialValues.movieId)
+		() => MovieService.getByIdOrSlug(initialValues.movieId),
 	);
 
 	const { data: languages, isLoading: ld3 } = useQuery(
 		['languages'],
-		LanguageService.getAll
+		LanguageService.getAll,
 	);
 
 	if (isLoading || ld2 || ld3) return <LoadingOverlay />;
@@ -148,7 +148,7 @@ const ShowInMovieForm = ({
 							setFieldValue(
 								'endAt',
 								addMinutes(value.$d, movieDetails.minutes),
-								true
+								true,
 							);
 
 							setFieldValue('startAt', value.$d, true);

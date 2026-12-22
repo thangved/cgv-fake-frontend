@@ -30,7 +30,7 @@ const EditCinema = () => {
 
 	const { data: cinema, isLoading } = useQuery(
 		['cinema', router.query.id],
-		() => CinemaService.getById(router.query.id)
+		() => CinemaService.getById(router.query.id),
 	);
 
 	const {
@@ -38,7 +38,7 @@ const EditCinema = () => {
 		isLoading: loading2,
 		refetch,
 	} = useQuery(['room', 'cinemaId', router.query.id], () =>
-		RoomService.getAll({ cinemaId: router.query.id })
+		RoomService.getAll({ cinemaId: router.query.id }),
 	);
 
 	const [deleteId, setDeleteId] = useState(null);
@@ -138,7 +138,7 @@ const EditCinema = () => {
 										label="Edit"
 										onClick={() => {
 											router.push(
-												`/acp/rooms/${row.id}/edit`
+												`/acp/rooms/${row.id}/edit`,
 											);
 										}}
 									/>,

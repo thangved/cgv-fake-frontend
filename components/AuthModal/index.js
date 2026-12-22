@@ -93,7 +93,7 @@ const AuthModal = ({ open, onClose }) => {
 											.email('Địa chỉ email không hợp lệ')
 											.required('Vui lòng nhập email'),
 										password: Yup.string().required(
-											'Vui lòng nhập mật khẩu'
+											'Vui lòng nhập mật khẩu',
 										),
 									})}
 									onSubmit={handleLogin}
@@ -165,29 +165,29 @@ const AuthModal = ({ open, onClose }) => {
 									}}
 									validationSchema={Yup.object().shape({
 										fullName: Yup.string().required(
-											'Vui lòng nhập họ tên'
+											'Vui lòng nhập họ tên',
 										),
 										email: Yup.string()
 											.required('Vui lòng nhập email')
 											.email(
-												'Địa chỉ email không hợp lệ'
+												'Địa chỉ email không hợp lệ',
 											),
 										genderId: Yup.number().required(
-											'Vui lòng chọn giới tính'
+											'Vui lòng chọn giới tính',
 										),
 										dateOfBirth: Yup.date().required(
-											'Vui lòng nhập ngày sinh'
+											'Vui lòng nhập ngày sinh',
 										),
 										password: Yup.string().required(
-											'Vui lòng nhập mật khẩu'
+											'Vui lòng nhập mật khẩu',
 										),
 										cfpassword: Yup.string()
 											.required(
-												'Vui lòng nhập lại mật khẩu'
+												'Vui lòng nhập lại mật khẩu',
 											)
 											.oneOf(
 												[Yup.ref('password'), null],
-												'Mật khẩu nhập lại không chính xác'
+												'Mật khẩu nhập lại không chính xác',
 											),
 									})}
 									onSubmit={handleRegister}

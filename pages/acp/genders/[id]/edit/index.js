@@ -11,7 +11,7 @@ const EditGender = () => {
 
 	const { data: gender, isLoading } = useQuery(
 		['gender', router.query.id],
-		() => GenderService.getById(router.query.id)
+		() => GenderService.getById(router.query.id),
 	);
 
 	const handleUpdate = async (values) => {

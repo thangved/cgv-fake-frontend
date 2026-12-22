@@ -20,12 +20,12 @@ const Header = () => {
 
 	const { data: moviesShowNow, isLoading: loading1 } = useQuery(
 		['movies', 'now'],
-		() => MovieService.getAll({ show: 'now' })
+		() => MovieService.getAll({ show: 'now' }),
 	);
 
 	const { data: moviesShowComing, isLoading: loading2 } = useQuery(
 		['movies', 'coming'],
-		() => MovieService.getAll({ show: 'coming' })
+		() => MovieService.getAll({ show: 'coming' }),
 	);
 
 	if (loading1 || loading2) return <LoadingOverlay />;

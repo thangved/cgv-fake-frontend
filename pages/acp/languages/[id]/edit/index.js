@@ -14,7 +14,7 @@ const EditBanner = () => {
 
 	const { data: language, isLoading } = useQuery(
 		['language', router.query.id],
-		() => LanguageService.getById(router.query.id)
+		() => LanguageService.getById(router.query.id),
 	);
 
 	const handleUpdate = async (values) => {

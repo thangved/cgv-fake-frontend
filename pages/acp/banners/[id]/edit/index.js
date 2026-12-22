@@ -14,7 +14,7 @@ const EditBanner = () => {
 
 	const { data: banner, isLoading } = useQuery(
 		['banner', router.query.id],
-		() => BannerService.getById(router.query.id)
+		() => BannerService.getById(router.query.id),
 	);
 
 	const handleUpdate = async (values) => {

@@ -105,7 +105,7 @@ const Provinces = () => {
 										label="Edit"
 										onClick={() => {
 											router.push(
-												`/acp/provinces/${row.id}/edit`
+												`/acp/provinces/${row.id}/edit`,
 											);
 										}}
 									/>,

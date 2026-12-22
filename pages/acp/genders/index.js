@@ -104,7 +104,7 @@ const Genders = () => {
 										label="Edit"
 										onClick={() => {
 											router.push(
-												`/acp/genders/${row.id}/edit`
+												`/acp/genders/${row.id}/edit`,
 											);
 										}}
 									/>,

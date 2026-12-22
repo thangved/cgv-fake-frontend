@@ -17,7 +17,7 @@ const Invoice = () => {
 
 	const { data: invoiceDetails } = useQuery(
 		['invoice', router.query.id],
-		() => InvoiceService.getById(router.query.id)
+		() => InvoiceService.getById(router.query.id),
 	);
 
 	if (!invoiceDetails) return <LoadingOverlay />;
@@ -52,7 +52,7 @@ const Invoice = () => {
 						<p>
 							<FontAwesomeIcon icon={faCalendar} />{' '}
 							{dayjs(invoiceDetails.show.startAt).format(
-								'DD/MM/YYYY HH:mm'
+								'DD/MM/YYYY HH:mm',
 							)}{' '}
 							- {dayjs(invoiceDetails.show.endAt).format('HH:mm')}
 						</p>

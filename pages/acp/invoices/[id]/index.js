@@ -14,7 +14,7 @@ const EditRoom = () => {
 
 	const { data: invoice, isLoading } = useQuery(
 		['invoice', router.query.id],
-		() => InvoiceService.getById(router.query.id)
+		() => InvoiceService.getById(router.query.id),
 	);
 
 	if (isLoading) return <LoadingOverlay />;

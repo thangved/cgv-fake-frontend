@@ -57,7 +57,7 @@ const Movie = ({ movieDetails, showNows, provinces }) => {
 	const { data: cinemas } = useQuery(
 		['cinemas', 'provinceId', filter.provinceId],
 		() => CinemaService.getAll({ provinceId: filter.provinceId }),
-		{ initialData: [] }
+		{ initialData: [] },
 	);
 
 	const { data: shows } = useQuery(
@@ -68,7 +68,7 @@ const Movie = ({ movieDetails, showNows, provinces }) => {
 				group: true,
 				...filter,
 			}),
-		{ initialData: [] }
+		{ initialData: [] },
 	);
 
 	const currentUser = useSelector((state) => state.user.value);
@@ -103,10 +103,10 @@ const Movie = ({ movieDetails, showNows, provinces }) => {
 							initialValues={{
 								...movieDetails,
 								countries: movieDetails.countries.map(
-									(e) => e.id
+									(e) => e.id,
 								),
 								categories: movieDetails.categories.map(
-									(e) => e.id
+									(e) => e.id,
 								),
 							}}
 							submitText="Lưu"
@@ -229,7 +229,7 @@ const Movie = ({ movieDetails, showNows, provinces }) => {
 											</span>
 											<span>
 												{dayjs(
-													movieDetails.showAt
+													movieDetails.showAt,
 												).format(' DD/MM/YYYY')}
 											</span>
 										</div>

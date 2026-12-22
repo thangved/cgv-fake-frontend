@@ -14,7 +14,7 @@ const EditCategory = () => {
 
 	const { data: seatType, isLoading } = useQuery(
 		['seat-type', router.query.id],
-		() => SeatTypeService.getById(router.query.id)
+		() => SeatTypeService.getById(router.query.id),
 	);
 
 	const handleUpdate = async (values) => {

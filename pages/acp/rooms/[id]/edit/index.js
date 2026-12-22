@@ -18,12 +18,12 @@ const EditRoom = () => {
 	const [loading, setLoading] = useState(false);
 
 	const { data: room, isLoading } = useQuery(['room', router.query.id], () =>
-		RoomService.getById(router.query.id)
+		RoomService.getById(router.query.id),
 	);
 
 	const { data: seatRows, isLoading: ld2 } = useQuery(
 		['seats', 'roomId', router.query.id],
-		() => SeatRowService.getAll({ roomId: router.query.id })
+		() => SeatRowService.getAll({ roomId: router.query.id }),
 	);
 
 	const handleUpdate = async (values) => {

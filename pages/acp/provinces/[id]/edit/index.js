@@ -14,7 +14,7 @@ const EditProvince = () => {
 
 	const { data: province, isLoading } = useQuery(
 		['province', router.query.id],
-		() => ProvinceService.getById(router.query.id)
+		() => ProvinceService.getById(router.query.id),
 	);
 
 	const handleUpdate = async (values) => {

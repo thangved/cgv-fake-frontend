@@ -35,7 +35,7 @@ const CreateInCinema = ({ movieDetails, cinemaDetails }) => {
 			ShowService.getAll({
 				cinemaId: cinemaDetails.id,
 				movieId: movieDetails.id,
-			})
+			}),
 	);
 
 	const handleCreate = async (value) => {
@@ -84,11 +84,11 @@ const CreateInCinema = ({ movieDetails, cinemaDetails }) => {
 								roomId: 0,
 								languageId: 0,
 								startAt: dayjs(new Date()).format(
-									'YYYY-MM-DDTHH:mm'
+									'YYYY-MM-DDTHH:mm',
 								),
 								endAt: addMinutes(
 									new Date(),
-									movieDetails.minutes
+									movieDetails.minutes,
 								),
 								cinemaId: cinemaDetails.id,
 							}}

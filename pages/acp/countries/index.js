@@ -104,7 +104,7 @@ const Categories = () => {
 										label="Edit"
 										onClick={() => {
 											router.push(
-												`/acp/countries/${row.id}/edit`
+												`/acp/countries/${row.id}/edit`,
 											);
 										}}
 									/>,

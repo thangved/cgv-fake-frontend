@@ -20,7 +20,7 @@ const RoomForm = ({
 }) => {
 	const { data: cinema, isLoading } = useQuery(
 		['cinema', initialValues.cinemaId],
-		() => CinemaService.getById(initialValues.cinemaId)
+		() => CinemaService.getById(initialValues.cinemaId),
 	);
 
 	if (isLoading) return <LoadingOverlay />;
@@ -50,7 +50,7 @@ const RoomForm = ({
 				initialValues={initialValues}
 				validationSchema={Yup.object().shape({
 					name: Yup.string().required(
-						'Vui lòng nhập tên phòng chiếu'
+						'Vui lòng nhập tên phòng chiếu',
 					),
 				})}
 				enableReinitialize

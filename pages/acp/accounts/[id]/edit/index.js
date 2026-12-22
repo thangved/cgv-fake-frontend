@@ -12,7 +12,7 @@ const EditAccount = () => {
 
 	const { data: account, isLoading } = useQuery(
 		['account', router.query.id],
-		() => AccountService.getById(router.query.id)
+		() => AccountService.getById(router.query.id),
 	);
 
 	const handleUpdate = async (values) => {

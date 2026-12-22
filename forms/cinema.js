@@ -19,7 +19,7 @@ const CinemaForm = ({
 }) => {
 	const { data: provinces, isLoading } = useQuery(
 		['provinces'],
-		ProvinceService.getAll
+		ProvinceService.getAll,
 	);
 
 	if (isLoading) return <LoadingOverlay />;

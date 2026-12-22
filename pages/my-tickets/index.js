@@ -15,7 +15,7 @@ import Button from '@/components/Button';
 const MyTickets = () => {
 	const { data: invoices, isLoading } = useQuery(
 		['invoices', 'me'],
-		InvoiceService.getAll
+		InvoiceService.getAll,
 	);
 
 	return (
@@ -48,7 +48,7 @@ const MyTickets = () => {
 								<p>
 									<FontAwesomeIcon icon={faCalendar} />{' '}
 									{dayjs(e.show.startAt).format(
-										'DD/MM/YYYY HH:mm'
+										'DD/MM/YYYY HH:mm',
 									)}{' '}
 									- {dayjs(e.show.endAt).format('HH:mm')}
 								</p>

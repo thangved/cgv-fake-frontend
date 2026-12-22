@@ -130,7 +130,7 @@ const EditSeats = () => {
 		isLoading,
 		isError,
 	} = useQuery(['room', router.query.id], () =>
-		RoomService.getById(router.query.id)
+		RoomService.getById(router.query.id),
 	);
 
 	const {
@@ -138,7 +138,7 @@ const EditSeats = () => {
 		refetch,
 		isLoading: loading2,
 	} = useQuery(['seat-rows', 'roomId', router.query.id], () =>
-		SeatRowService.getAll({ roomId: router.query.id })
+		SeatRowService.getAll({ roomId: router.query.id }),
 	);
 
 	if (isLoading || isError || loading2) return <LoadingOverlay />;

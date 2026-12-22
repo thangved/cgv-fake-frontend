@@ -90,7 +90,7 @@ const Rooms = () => {
 										label="Edit"
 										onClick={() => {
 											router.push(
-												`/acp/rooms/${row.id}/edit`
+												`/acp/rooms/${row.id}/edit`,
 											);
 										}}
 									/>,

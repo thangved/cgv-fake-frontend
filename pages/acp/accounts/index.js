@@ -129,7 +129,7 @@ const Accounts = () => {
 									label="Edit"
 									onClick={() => {
 										router.push(
-											`/acp/accounts/${row.id}/edit`
+											`/acp/accounts/${row.id}/edit`,
 										);
 									}}
 								/>,

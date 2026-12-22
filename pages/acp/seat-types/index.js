@@ -120,7 +120,7 @@ const Categories = () => {
 										label="Edit"
 										onClick={() => {
 											router.push(
-												`/acp/seat-types/${row.id}/edit`
+												`/acp/seat-types/${row.id}/edit`,
 											);
 										}}
 									/>,

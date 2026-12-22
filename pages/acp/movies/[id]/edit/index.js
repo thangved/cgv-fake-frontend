@@ -14,7 +14,7 @@ const EditMovie = () => {
 
 	const { data: movie, isLoading } = useQuery(
 		['banner', router.query.id],
-		() => MovieService.getByIdOrSlug(router.query.id)
+		() => MovieService.getByIdOrSlug(router.query.id),
 	);
 
 	const handleUpdate = async (values) => {

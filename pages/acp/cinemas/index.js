@@ -117,7 +117,7 @@ const Cinemas = () => {
 										label="Edit"
 										onClick={() => {
 											router.push(
-												`/acp/cinemas/${row.id}/edit`
+												`/acp/cinemas/${row.id}/edit`,
 											);
 										}}
 									/>,

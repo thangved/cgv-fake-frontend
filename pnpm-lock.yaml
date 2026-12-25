@@ -52,7 +52,7 @@ importers:
         version: 16.5.3
       '@reduxjs/toolkit':
         specifier: ^2.16.0
-        version: 2.16.0(@types/react@19.3.4)(react-redux@9.3.3(@types/react@19.3.4)(react@19.3.1)(redux@5.0.1))(react@19.3.1)
+        version: 2.16.0(@types/react@19.3.4)(react-redux@9.3.2(@types/react@19.3.4)(react@19.3.1)(redux@5.0.1))(react@19.3.1)
       '@tanstack/react-query':
         specifier: ^5.108.9
         version: 5.108.9(@types/react@19.3.4)(react@19.3.1)
@@ -115,7 +115,7 @@ importers:
         version: 2.2.0(react@19.3.1)
       react-redux:
         specifier: ^9.3.2
-        version: 9.3.3(@types/react@19.3.4)(react@19.3.1)(redux@5.0.1)
+        version: 9.3.2(@types/react@19.3.4)(react@19.3.1)(redux@5.0.1)
       react-responsive-carousel:
         specifier: ^3.2.23
         version: 3.2.23
@@ -3538,8 +3538,8 @@ packages:
     peerDependencies:
       react: '*'
 
-  react-redux@9.3.3:
-    resolution: {integrity: sha512-fP3qV5wbxt6frixn4FPlFrwNZU2fbw2c8L3Xu8p0dpmP+YM9JFG3/A+tFb2559t84ZWJRRBERG+y9Ck/pXE66A==}
+  react-redux@9.3.2:
+    resolution: {integrity: sha512-epJxEu+axW2y3O8EwYmRoqYL9/rCc64hLuctha/jeuOIZZknev/n32liFE1gi3tOxJmZ9igUybStBNiNx/mCXg==}
     peerDependencies:
       '@types/react': ^18.2.25 || ^19
       react: ^18.0 || ^19
@@ -6398,7 +6398,7 @@ snapshots:
 
   '@protobufjs/utf8@1.1.2': {}
 
-  '@reduxjs/toolkit@2.16.0(@types/react@19.3.4)(react-redux@9.3.3(@types/react@19.3.4)(react@19.3.1)(redux@5.0.1))(react@19.3.1)':
+  '@reduxjs/toolkit@2.16.0(@types/react@19.3.4)(react-redux@9.3.2(@types/react@19.3.4)(react@19.3.1)(redux@5.0.1))(react@19.3.1)':
     dependencies:
       '@standard-schema/spec': 1.1.0
       '@standard-schema/utils': 0.3.0
@@ -6409,7 +6409,7 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.4
       react: 19.3.1
-      react-redux: 9.3.3(@types/react@19.3.4)(react@19.3.1)(redux@5.0.1)
+      react-redux: 9.3.2(@types/react@19.3.4)(react@19.3.1)(redux@5.0.1)
 
   '@rtsao/scc@1.1.0': {}
 
@@ -8794,7 +8794,7 @@ snapshots:
       qrcode-generator: 2.0.4
       react: 19.3.1
 
-  react-redux@9.3.3(@types/react@19.3.4)(react@19.3.1)(redux@5.0.1):
+  react-redux@9.3.2(@types/react@19.3.4)(react@19.3.1)(redux@5.0.1):
     dependencies:
       react: 19.3.1
     optionalDependencies:
